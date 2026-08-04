@@ -13,6 +13,7 @@
   <a href="https://github.com/go-ruby-commonmark/commonmark/blob/main/LICENSE"><img alt="License: BSD-3-Clause" src="https://img.shields.io/badge/license-BSD--3--Clause-blue?style=flat-square"></a>
   <img alt="Go 1.26.4+" src="https://img.shields.io/badge/go-1.26.4%2B-00ADD8?style=flat-square&logo=go&logoColor=white">
   <img alt="Coverage 100%" src="https://img.shields.io/badge/coverage-100%25-1a7f37?style=flat-square">
+  <a href="https://spec.commonmark.org/0.31.2/"><img alt="CommonMark spec v0.31.2 652/652" src="https://img.shields.io/badge/CommonMark_spec_v0.31.2-652%2F652-1a7f37?style=flat-square"></a>
 </p>
 
 ---
@@ -42,8 +43,10 @@ coverage, CI green across 6 arches and 3 OSes.
 
 ## Status
 
-**Pure-Go, CGO=0, differential-tested.** A faithful port of Ruby's `commonmark`, validated
-against the system `ruby` at 100% coverage, `gofmt` + `go vet` clean, CI green
+**Spec-complete — pure-Go, CGO=0.** A faithful port of Ruby's `commonmark` that
+passes **all 652/652 CommonMark spec v0.31.2 examples, byte-exact** (100%, 0 known
+gaps, held by a regression ratchet), validated against the system `ruby` at 100%
+coverage, `gofmt` + `go vet` clean, CI green
 across the six 64-bit Go targets (amd64, arm64, riscv64, loong64, ppc64le,
 s390x — including the big-endian lane). It is bound into the
 [go-embedded-ruby](https://github.com/go-embedded-ruby/ruby) (`rbgo`) ecosystem
